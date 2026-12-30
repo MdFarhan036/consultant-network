@@ -1702,7 +1702,7 @@ videos: [
 
               <button
                 type="button"
-                className="btn btn-primary"
+                className="btns btn-btn-primary"
                 onClick={scrollToForm}
               >
 
