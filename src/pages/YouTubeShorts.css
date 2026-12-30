@@ -1,0 +1,205 @@
+/* College Nirnay YouTube Shorts carousel */
+.cn-shorts {
+  --cn-red: #d9233e;
+  --cn-navy: #10264b;
+  position: relative;
+  overflow: hidden;
+  padding: clamp(54px, 7vw, 92px) 20px 58px;
+  background: linear-gradient(180deg, #f4f7fc 0%, #fff 42%, #f7f9fc 100%);
+  color: var(--cn-navy);
+  isolation: isolate;
+}
+.cn-shorts-heading {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+.cn-shorts-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 17px;
+  color: var(--cn-red);
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: .18em;
+}
+.cn-shorts-eyebrow span { width: 38px; height: 1px; background: var(--cn-red); }
+.cn-shorts-heading h2 {
+  margin: 0;
+  color: var(--cn-navy);
+  font-size: clamp(30px, 4.2vw, 48px);
+  line-height: 1.12;
+  font-weight: 850;
+  letter-spacing: -.045em;
+}
+.cn-shorts-heading p {
+  max-width: 780px;
+  margin: 16px auto 0;
+  color: #596579;
+  font-size: clamp(14px, 1.35vw, 17px);
+  line-height: 1.65;
+}
+.cn-shorts-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 520px;
+}
+.cn-shorts-backdrop {
+  position: absolute;
+  z-index: -1;
+  top: 12%;
+  width: 52%;
+  height: 72%;
+  border-radius: 22px;
+  background: linear-gradient(120deg, rgba(16,38,75,.85), rgba(32,119,184,.48)), url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1500&q=75") center/cover;
+  opacity: .75;
+  filter: saturate(.7);
+}
+.cn-shorts-backdrop-left { left: -10%; transform: rotate(3deg); }
+.cn-shorts-backdrop-right { right: -10%; transform: rotate(-3deg); }
+.cn-shorts-cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: min(100%, 1120px);
+  perspective: 1200px;
+}
+.cn-short-card {
+  position: relative;
+  flex: 0 0 290px;
+  height: 500px;
+  overflow: hidden;
+  border: 5px solid #fff;
+  border-radius: 27px;
+  background: #dbe5f2;
+  box-shadow: 0 18px 45px rgba(16, 38, 75, .2);
+}
+.cn-short-card.is-featured {
+  z-index: 2;
+  flex-basis: 350px;
+  height: 560px;
+  border-width: 6px;
+  box-shadow: 0 22px 55px rgba(16, 38, 75, .28);
+}
+.cn-short-card.is-left { margin-right: -24px; transform: perspective(900px) rotateY(12deg) scale(.91); }
+.cn-short-card.is-right { margin-left: -24px; transform: perspective(900px) rotateY(-12deg) scale(.91); }
+.cn-short-thumbnail { width: 100%; height: 100%; display: block; object-fit: cover; }
+.cn-short-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,22,48,.08) 5%, transparent 38%, rgba(5,17,39,.82) 100%); pointer-events: none; }
+.cn-short-brand {
+  position: absolute;
+  top: 17px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.92);
+  color: #15294b;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: .04em;
+}
+.cn-short-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  padding-left: 5px;
+  border: 7px solid rgba(255,255,255,.85);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--cn-red);
+  box-shadow: 0 7px 24px rgba(0,0,0,.2);
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  transition: transform .2s ease, background .2s ease;
+}
+.cn-short-play:hover { transform: translate(-50%, -50%) scale(1.08); background: #fff4f5; }
+.cn-short-info {
+  position: absolute;
+  right: 20px;
+  bottom: 22px;
+  left: 20px;
+  display: grid;
+  gap: 7px;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0,0,0,.3);
+}
+.cn-short-info strong { font-size: 21px; font-weight: 850; }
+.cn-short-info span { font-size: 14px; line-height: 1.4; font-weight: 600; }
+.cn-short-card-hit { position: absolute; inset: 0; z-index: 1; width: 100%; border: 0; background: transparent; cursor: pointer; }
+.cn-shorts-arrow {
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--cn-red);
+  box-shadow: 0 5px 22px rgba(16,38,75,.16);
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+.cn-shorts-prev { left: max(2%, calc((100% - 1240px)/2)); }
+.cn-shorts-next { right: max(2%, calc((100% - 1240px)/2)); }
+.cn-shorts-arrow:hover { background: var(--cn-red); color: #fff; }
+.cn-shorts-pagination { display: flex; justify-content: center; gap: 8px; margin-top: 22px; }
+.cn-shorts-pagination button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 20px; background: #cbd3df; cursor: pointer; transition: width .2s ease, background .2s ease; }
+.cn-shorts-pagination button.active { width: 27px; background: var(--cn-red); }
+.cn-shorts-modal {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(4, 12, 27, .82);
+  backdrop-filter: blur(7px);
+}
+.cn-shorts-modal-panel { position: relative; width: min(100%, 760px); padding: 16px; border-radius: 18px; background: #fff; box-shadow: 0 25px 80px rgba(0,0,0,.35); }
+.cn-shorts-player { width: 100%; aspect-ratio: 16/9; overflow: hidden; border-radius: 11px; background: #07152b; }
+.cn-shorts-player iframe { width: 100%; height: 100%; border: 0; }
+.cn-shorts-modal-panel h3 { margin: 13px 44px 3px 4px; color: var(--cn-navy); font-size: 17px; }
+.cn-shorts-close { position: absolute; z-index: 2; top: 22px; right: 22px; display: grid; place-items: center; width: 38px; height: 38px; border: 0; border-radius: 50%; background: #fff; color: #172a4a; box-shadow: 0 2px 12px rgba(0,0,0,.18); cursor: pointer; }
+@media (max-width: 900px) {
+  .cn-shorts-stage { min-height: 470px; }
+  .cn-short-card { flex-basis: 240px; height: 420px; }
+  .cn-short-card.is-featured { flex-basis: 290px; height: 480px; }
+  .cn-shorts-arrow { width: 48px; height: 48px; }
+}
+@media (max-width: 620px) {
+  .cn-shorts { padding: 48px 12px 42px; }
+  .cn-shorts-heading { margin-bottom: 28px; }
+  .cn-shorts-eyebrow { font-size: 10px; letter-spacing: .13em; gap: 9px; }
+  .cn-shorts-eyebrow span { width: 24px; }
+  .cn-shorts-heading h2 { font-size: clamp(28px, 8vw, 38px); }
+  .cn-shorts-heading p { font-size: 13px; padding: 0 8px; }
+  .cn-shorts-stage { min-height: 450px; }
+  .cn-shorts-cards { width: 100%; }
+  .cn-short-card { display: none; }
+  .cn-short-card.is-featured { display: block; flex: 0 1 285px; width: min(78vw, 285px); height: min(112vw, 500px); }
+  .cn-shorts-arrow { width: 42px; height: 42px; }
+  .cn-shorts-prev { left: 3px; }
+  .cn-shorts-next { right: 3px; }
+  .cn-short-play { width: 65px; height: 65px; }
+  .cn-shorts-modal-panel { padding: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cn-short-play, .cn-shorts-pagination button { transition: none; }
+}
