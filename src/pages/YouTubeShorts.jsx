@@ -5,44 +5,37 @@ import { ChevronLeft, ChevronRight, Play, X } from "lucide-react";
 
 import "./YouTubeShorts.css";
 
-// Replace these demo video IDs with videos from your YouTube channel.
-// Keep the IDs only (the part after youtu.be/ or v=).
+// Temporary: use the same Google Drive video in all three cards.
+const DRIVE_VIDEO_ID = "166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9";
+const DRIVE_VIDEO_URL = `https://drive.google.com/file/d/${DRIVE_VIDEO_ID}/preview`;
+const DRIVE_THUMBNAIL_URL = `https://drive.google.com/thumbnail?id=${DRIVE_VIDEO_ID}&sz=w1000`;
+
 const DEMO_VIDEOS = [
   {
-    id: "M7lc1UVf-VE",
-    title: "One Platform That Solves It All",
+    id: DRIVE_VIDEO_ID,
+    video_url: DRIVE_VIDEO_URL,
+    thumbnail_url: DRIVE_THUMBNAIL_URL,
+    title: "G EDUCONNECT – Featured Video",
     person: "G EDUCONNECT",
     caption: "Your decisions today define your success tomorrow.",
   },
   {
-    id: "ysz5S6PUM-U",
-    title: "Not Sure What to Study?",
-    person: "Admissions Guidance",
-    caption: "Explore courses that match your goals.",
-  },
-  {
-    id: "ScMzIvxBSi4",
-    title: "How to Choose the Right College",
+    id: DRIVE_VIDEO_ID,
+    video_url: DRIVE_VIDEO_URL,
+    thumbnail_url: DRIVE_THUMBNAIL_URL,
+    title: "G EDUCONNECT – Featured Video",
     person: "G EDUCONNECT",
-    caption: "Shortlist colleges with confidence.",
+    caption: "Explore your education opportunities with us.",
   },
   {
-    id: "aqz-KE-bpKQ",
-    title: "Plan Your Next Step After Class 12th",
-    person: "Career Guidance",
-    caption: "Make an informed decision about your future.",
-  },
-  {
-    id: "jNQXAC9IVRw",
-    title: "Get Guidance. Move Forward.",
+    id: DRIVE_VIDEO_ID,
+    video_url: DRIVE_VIDEO_URL,
+    thumbnail_url: DRIVE_THUMBNAIL_URL,
+    title: "G EDUCONNECT – Featured Video",
     person: "G EDUCONNECT",
-    caption: "Connect with the right education experts.",
+    caption: "Get guidance. Make an informed decision.",
   },
 ];
-
-function getThumbnail(id) {
-  return `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
-}
 
 export default function YouTubeShorts({
   videos = DEMO_VIDEOS,
@@ -113,11 +106,14 @@ export default function YouTubeShorts({
               >
                 <img
                   className="cn-short-thumbnail"
-                  src={video.thumbnail_url || video.image || getThumbnail(video.id)}
+                  src={video.thumbnail_url || video.image}
                   alt=""
                   loading={isFeatured ? "eager" : "lazy"}
                   decoding="async"
-                  onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80"; }}
+                  onError={(event) => {
+                    event.currentTarget.onerror = null;
+                    event.currentTarget.src = "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80";
+                  }}
                 />
                 <div className="cn-short-shade" />
                 <div className="cn-short-brand"><Play size={17} /> G EDUCONNECT</div>
@@ -154,7 +150,7 @@ export default function YouTubeShorts({
       <div className="cn-shorts-pagination" aria-label="Choose a video">
         {safeVideos.map((video, index) => (
           <button
-            key={video.id}
+            key={`${video.id}-${index}`}
             type="button"
             className={index === activeIndex ? "active" : ""}
             onClick={() => setActiveIndex(index)}
@@ -173,9 +169,9 @@ export default function YouTubeShorts({
             </button>
             <div className="cn-shorts-player">
               <iframe
-                src={`https://www.youtube-nocookie.com/embed/${playingVideo.id}?autoplay=1&rel=0`}
+                src={playingVideo.video_url || `https://www.youtube-nocookie.com/embed/${playingVideo.id}?autoplay=1&rel=0`}
                 title={playingVideo.title}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="autoplay; encrypted-media; picture-in-picture"
                 allowFullScreen
               />
             </div>
