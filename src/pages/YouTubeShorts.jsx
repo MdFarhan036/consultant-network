@@ -113,11 +113,11 @@ export default function YouTubeShorts({
               >
                 <img
                   className="cn-short-thumbnail"
-                  src={getThumbnail(video.id)}
+                  src={video.thumbnail_url || video.image || getThumbnail(video.id)}
                   alt=""
                   loading={isFeatured ? "eager" : "lazy"}
                   decoding="async"
-                  onError={(event) => { event.currentTarget.src = `https://i.ytimg.com/vi/${video.id}/mqdefault.jpg`; }}
+                  onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80"; }}
                 />
                 <div className="cn-short-shade" />
                 <div className="cn-short-brand"><Play size={17} /> G EDUCONNECT</div>
