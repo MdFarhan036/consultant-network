@@ -1941,3 +1941,16 @@
   .hero.hero-background-carousel { min-height: 620px; }
   .hero.hero-background-carousel .hero-bg-image img { object-position: center; }
 }
+
+/* Statistics card: overlap the hero bottom edge, matching the reference layout. */
+.cn-db .stats-strip {
+    position: relative;
+    z-index: 5;
+    margin-top: -28px;
+}
+
+@media (max-width: 576px) {
+    .cn-db .stats-strip {
+        margin-top: -22px;
+    }
+}
