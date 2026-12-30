@@ -815,7 +815,7 @@ export default function ConsultantsNetwork() {
       try {
 
         const response = await fetch(
-          "/india.json",
+          "https://raw.githubusercontent.com/india-in-data/india-states-2019/master/india_states.geojson",
           {
             signal: controller.signal,
           }
