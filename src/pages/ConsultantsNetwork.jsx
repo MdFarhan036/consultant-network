@@ -1392,9 +1392,9 @@ videos: [
           >
 
             <img
-              key={currentSlide?.id}
-              src={currentSlide?.src || consultantAbout}
+              src="https://raw.githubusercontent.com/MdFarhan036/consultant-network/main/BPS_4943.JPG"
               alt=""
+              fetchPriority="high"
             />
 
           </div>
@@ -1456,115 +1456,6 @@ videos: [
 
           </div>
 
-          {/* FLOATING BENEFITS */}
-
-          <div className="hero-floating-benefits">
-
-            <div className="floating-card float-one">
-
-              <GraduationCap />
-
-              <span>
-                {heroSlides[0]?.label || "University Access"}
-              </span>
-
-            </div>
-
-            <div className="floating-card float-two">
-
-              <Headphones />
-
-              <span>
-                {heroSlides[1]?.label || "Dedicated Assistance"}
-              </span>
-
-            </div>
-
-            <div className="floating-card float-three">
-
-              <TrendingUp />
-
-              <span>
-                {heroSlides[2]?.label || "Business Growth"}
-              </span>
-
-            </div>
-
-          </div>
-
-          {/* HERO CONTROLS */}
-
-          <div className="hero-carousel-controls">
-
-            <button
-              type="button"
-              aria-label="Previous hero image"
-              onClick={() =>
-                setHeroIndex(
-                  (i) =>
-                    rotate(
-                      i,
-                      heroSlides.length,
-                      -1
-                    )
-                )
-              }
-            >
-
-              <ChevronLeft size={17} />
-
-            </button>
-
-            <div className="hero-carousel-dots">
-
-              {heroSlides.map(
-                (slide, i) => (
-
-                  <button
-                    type="button"
-                    key={slide.id}
-                    aria-label={`Show hero image ${i + 1}`}
-                    className={
-                      i === heroIndex % (heroSlides.length || 1)
-                        ? "active"
-                        : ""
-                    }
-                    onClick={() =>
-                      setHeroIndex(i)
-                    }
-                  />
-
-                )
-              )}
-
-            </div>
-
-            <button
-              type="button"
-              aria-label="Next hero image"
-              onClick={() =>
-                setHeroIndex(
-                  (i) =>
-                    rotate(
-                      i,
-                      heroSlides.length,
-                      1
-                    )
-                )
-              }
-            >
-
-              <ChevronRight size={17} />
-
-            </button>
-
-          </div>
-
-          <div className="hero-slide-label">
-
-            {currentSlide?.label}
-
-          </div>
 
         </section>
       )}
