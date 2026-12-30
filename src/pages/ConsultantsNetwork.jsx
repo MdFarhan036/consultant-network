@@ -1608,8 +1608,8 @@ videos: [
             <div className="cn-about-image">
 
               <img
-                src="https://raw.githubusercontent.com/MdFarhan036/consultant-network/main/dae93dbe-9fc1-4ea7-bbce-1f56f74db193.png"
-                alt="G Educonnect consultant network"
+                src="https://api.geduconnect.com/uploads/gallery/1798612131472-499745805.webp"
+                alt="G Educonnect consultant partner event"
                 loading="lazy"
               />
 
@@ -1702,7 +1702,7 @@ videos: [
 
               <button
                 type="button"
-                className="btn btn-primary"
+                className="btns btn-btn-primary"
                 onClick={scrollToForm}
               >
 
@@ -2798,7 +2798,7 @@ videos: [
 
             </button>
 
-            {activeVideo.video_type === "youtube" && videoEmbed(activeVideo.video_url) ? <iframe title={activeVideo.title} src={videoEmbed(activeVideo.video_url)} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen style={{ width: "100%", aspectRatio: "16/9", border: 0 }} /> : (activeVideo.video_type === "upload" || /\.(mp4|webm)([?#].*)?$/i.test(activeVideo.video_url || "")) && resolveImage(activeVideo.video_url) ? <video src={resolveImage(activeVideo.video_url)} controls playsInline style={{ width: "100%", maxHeight: "65vh" }} /> : safeLink(activeVideo.video_url) ? <a className="btn btn-primary" href={safeLink(activeVideo.video_url)} target="_blank" rel="noopener noreferrer">Watch Video</a> : <p>Video unavailable.</p>}
+            {activeVideo.video_type === "youtube" && videoEmbed(activeVideo.video_url) ? <div className="cn-portrait-video"><iframe title={activeVideo.title} src={videoEmbed(activeVideo.video_url)} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen /></div> : (activeVideo.video_type === "upload" || /\.(mp4|webm)([?#].*)?$/i.test(activeVideo.video_url || "")) && resolveImage(activeVideo.video_url) ? <div className="cn-portrait-video"><video src={resolveImage(activeVideo.video_url)} controls playsInline /></div> : safeLink(activeVideo.video_url) ? <a className="btn btn-primary" href={safeLink(activeVideo.video_url)} target="_blank" rel="noopener noreferrer">Watch Video</a> : <p>Video unavailable.</p>}
 
             <h2>
 
