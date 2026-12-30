@@ -11,6 +11,14 @@ import {
 import L from "leaflet";
 
 const consultantAbout = "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=80";
+const DUMMY_IMAGES = {
+  consultant1: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80",
+  consultant2: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80",
+  consultant3: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=500&q=80",
+  event1: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80",
+  event2: "https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=1000&q=80",
+  event3: "https://images.unsplash.com/photo-1559223607-a43c990c692c?auto=format&fit=crop&w=1000&q=80",
+};
 
 import "leaflet/dist/leaflet.css";
 import "./ConsultantsNetwork.css";
@@ -790,9 +798,9 @@ export default function ConsultantsNetwork() {
       heroSlides: published(data.hero_slides).map(row => ({ ...row, src: resolveImage(row.image_url), alt: row.alt_text, label: row.slide_label })),
       benefits: cards(data.benefits),
       steps: cards(data.process_steps),
-      testimonials: published(data.testimonials).map(row => ({ ...row, role: row.designation, quote: row.testimonial, image: resolveImage(row.image_url) })),
-      videoStories: published(data.videos).map(row => ({ ...row, name: row.consultant_name, role: row.designation, label: row.poster_label, image: resolveImage(row.thumbnail_url) })),
-      events: published(data.events).map(row => ({ ...row, date: String(row.event_date || "").slice(0, 10), place: row.location, desc: row.description, image: resolveImage(row.cover_image), gallery: row.gallery || [] })),
+      testimonials: published(data.testimonials).map((row, index) => ({ ...row, role: row.designation, quote: row.testimonial, image: resolveImage(row.image_url, [DUMMY_IMAGES.consultant1, DUMMY_IMAGES.consultant2, DUMMY_IMAGES.consultant3][index % 3]) })),
+      videoStories: published(data.videos).map(row => ({ ...row, name: row.consultant_name, role: row.designation, label: row.poster_label, image: resolveImage(row.thumbnail_url, consultantAbout) })),
+      events: published(data.events).map((row, index) => ({ ...row, date: String(row.event_date || "").slice(0, 10), place: row.location, desc: row.description, image: resolveImage(row.cover_image, [DUMMY_IMAGES.event1, DUMMY_IMAGES.event2, DUMMY_IMAGES.event3][index % 3]), gallery: row.gallery || [] })),
       faqs: published(data.faqs).map(row => [row.question, row.answer, row.id])
     });
     setSettings(data.settings);
@@ -2244,9 +2252,10 @@ export default function ConsultantsNetwork() {
                 >
 
                   <img
-                    src={item.image || undefined}
+                    src={item.image || [DUMMY_IMAGES.consultant1, DUMMY_IMAGES.consultant2, DUMMY_IMAGES.consultant3][i % 3]}
                     alt={item.name}
                     loading="lazy"
+                    onError={(e) => { e.currentTarget.src = [DUMMY_IMAGES.consultant1, DUMMY_IMAGES.consultant2, DUMMY_IMAGES.consultant3][i % 3]; }}
                   />
 
                   <div className="quote-mark">
@@ -2389,9 +2398,10 @@ export default function ConsultantsNetwork() {
                 >
 
                   <img
-                    src={item.image || undefined}
+                    src={item.image || [DUMMY_IMAGES.event1, DUMMY_IMAGES.event2, DUMMY_IMAGES.event3][i % 3]}
                     alt={item.title}
                     loading="lazy"
+                    onError={(e) => { e.currentTarget.src = [DUMMY_IMAGES.event1, DUMMY_IMAGES.event2, DUMMY_IMAGES.event3][i % 3]; }}
                   />
 
                   <div className="event-info">
