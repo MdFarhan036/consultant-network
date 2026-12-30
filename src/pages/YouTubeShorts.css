@@ -50,17 +50,6 @@
   justify-content: center;
   min-height: 520px;
 }
-.cn-shorts-backdrop {
-  position: absolute;
-  z-index: -1;
-  top: 12%;
-  width: 52%;
-  height: 72%;
-  border-radius: 22px;
-  background: linear-gradient(120deg, rgba(16,38,75,.85), rgba(32,119,184,.48)), url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1500&q=75") center/cover;
-  opacity: .75;
-  filter: saturate(.7);
-}
 .cn-shorts-backdrop-left { left: -10%; transform: rotate(3deg); }
 .cn-shorts-backdrop-right { right: -10%; transform: rotate(-3deg); }
 .cn-shorts-cards {
