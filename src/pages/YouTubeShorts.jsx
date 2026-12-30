@@ -39,8 +39,8 @@ const DEMO_VIDEOS = [
 
 export default function YouTubeShorts({
   videos = DEMO_VIDEOS,
-  title = "After Class 12th, What’s Next?",
-  subtitle = "Watch our mentors explain how to choose a course, shortlist colleges and plan your next step.",
+  title = "Partner Stories",
+  subtitle = "Explore growth, journey",
   autoPlayCarousel = true,
 }) {
   const safeVideos = useMemo(
