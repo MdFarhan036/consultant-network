@@ -1,3 +1,4 @@
+import React from "react";
 import { useEffect, useMemo, useState } from "react";
 
 import { ChevronLeft, ChevronRight, Play, X } from "lucide-react";
