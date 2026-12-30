@@ -2798,7 +2798,7 @@ videos: [
 
             </button>
 
-            {activeVideo.video_type === "youtube" && videoEmbed(activeVideo.video_url) ? <iframe title={activeVideo.title} src={videoEmbed(activeVideo.video_url)} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen style={{ width: "100%", aspectRatio: "16/9", border: 0 }} /> : (activeVideo.video_type === "upload" || /\.(mp4|webm)([?#].*)?$/i.test(activeVideo.video_url || "")) && resolveImage(activeVideo.video_url) ? <video src={resolveImage(activeVideo.video_url)} controls playsInline style={{ width: "100%", maxHeight: "65vh" }} /> : safeLink(activeVideo.video_url) ? <a className="btn btn-primary" href={safeLink(activeVideo.video_url)} target="_blank" rel="noopener noreferrer">Watch Video</a> : <p>Video unavailable.</p>}
+            {activeVideo.video_type === "youtube" && videoEmbed(activeVideo.video_url) ? <div className="cn-portrait-video"><iframe title={activeVideo.title} src={videoEmbed(activeVideo.video_url)} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen /></div> : (activeVideo.video_type === "upload" || /\.(mp4|webm)([?#].*)?$/i.test(activeVideo.video_url || "")) && resolveImage(activeVideo.video_url) ? <div className="cn-portrait-video"><video src={resolveImage(activeVideo.video_url)} controls playsInline /></div> : safeLink(activeVideo.video_url) ? <a className="btn btn-primary" href={safeLink(activeVideo.video_url)} target="_blank" rel="noopener noreferrer">Watch Video</a> : <p>Video unavailable.</p>}
 
             <h2>
 
