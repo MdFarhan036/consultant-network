@@ -1924,3 +1924,20 @@
   .cn-db .cn-map-container .leaflet-container { height: 340px !important; }
   .cn-db .cn-section-title { white-space: normal; font-size: clamp(23px,6vw,30px); }
 }
+
+
+/* FIXED HERO PHOTO — no rotating backgrounds or carousel controls */
+.hero.hero-background-carousel .hero-bg-image img {
+  animation: none !important;
+  object-fit: cover;
+  object-position: center 42%;
+}
+.hero.hero-background-carousel .hero-floating-benefits,
+.hero.hero-background-carousel .hero-carousel-controls,
+.hero.hero-background-carousel .hero-slide-label {
+  display: none !important;
+}
+@media (max-width: 760px) {
+  .hero.hero-background-carousel { min-height: 620px; }
+  .hero.hero-background-carousel .hero-bg-image img { object-position: center; }
+}

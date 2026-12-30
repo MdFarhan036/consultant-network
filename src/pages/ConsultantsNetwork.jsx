@@ -816,9 +816,10 @@ videos: [
   }
 ],
       events: [
-        { id: 1, is_active: 1, sort_order: 1, title: "Education Partner Meet", event_date: "2027-01-20", location: "Jaipur, Rajasthan", description: "Networking and university updates for education partners.", cover_image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=75", gallery: [] },
-        { id: 2, is_active: 1, sort_order: 2, title: "University Admission Webinar", event_date: "2027-02-05", location: "Virtual Seminar", description: "Admission guidance and program information webinar.", cover_image: "https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=900&q=75", gallery: [] },
-        { id: 3, is_active: 1, sort_order: 3, title: "Consultant Development Session", event_date: "2027-02-18", location: "Delhi, India", description: "Partner learning and engagement session.", cover_image: "https://images.unsplash.com/photo-1559223607-a43c990c692c?auto=format&fit=crop&w=900&q=75", gallery: [] }
+        { id: 1, is_active: 1, sort_order: 1, title: "Vision Meet Ajmer 2026", event_date: "2026-02-11", location: "Ajmer, Rajasthan", category: "Seminar", description: "The Geduconnect Vision Meet 2026 – Ajmer Region brought together old and new partners to share policy updates, strengthen collaboration, and discuss future strategies. The event highlighted the growing importance of digital marketing initiatives for better outreach and institutional growth.", cover_image: "https://api.geduconnect.com/uploads/gallery/1798612131472-499745805.webp", gallery: [] },
+        { id: 2, is_active: 1, sort_order: 2, title: "Business Meet 2025", event_date: "2025-03-09", location: "Jaipur, Rajasthan", category: "Success Party", description: "The Geduconnect Business Meet 2025 – Jaipur Region brought together partners and associates to share key policy updates, strengthen collaboration, and discuss future strategies. The event highlighted the growing importance of regular, distance, and online admissions, emphasizing the need for streamlined processes and stronger coordination to enhance student enrollment and institutional growth. Participants engaged in productive discussions on expanding outreach, improving support systems, and aligning with evolving education trends.", cover_image: "https://api.geduconnect.com/uploads/gallery/1798612147634-193041708.webp", gallery: [] },
+        { id: 3, is_active: 1, sort_order: 3, title: "The Geduconnect Vision Meet 2026 – Kota Region", event_date: "2026-02-09", location: "Kota, Rajasthan", category: "Seminar", description: "The Geduconnect Vision Meet 2026 – Kota Region gathered institutional leaders at Hotel Lilac on 11 February 2026. The exclusive meet encouraged collaboration, partnership building, and discussions on future educational strategies, strengthening regional connections and supporting growth through learning initiatives.", cover_image: "https://api.geduconnect.com/uploads/gallery/1798612167043-248002730.webp", gallery: [] },
+        { id: 4, is_active: 1, sort_order: 4, title: "Vision Meet 2026 – Jodhpur Region | G EduConnect Partner Meet", event_date: "2026-01-29", location: "Jodhpur, Rajasthan", category: "Seminar", description: "Vision Meet 2026 by G EduConnect united 80+ education consultants, academic leaders, and partners in Jodhpur to explore admission growth, institutional collaborations, student success strategies, and long-term business opportunities in the education sector.", cover_image: "https://api.geduconnect.com/uploads/gallery/1798612229525-763644829.webp", gallery: [] }
       ],
       faqs: [
         { id: 1, is_active: 1, sort_order: 1, question: "Who can join the consultant network?", answer: "Education consultants, counselling professionals and eligible consultancy firms can submit a partnership enquiry." },
@@ -1391,9 +1392,9 @@ videos: [
           >
 
             <img
-              key={currentSlide?.id}
-              src={currentSlide?.src || consultantAbout}
+              src="https://raw.githubusercontent.com/MdFarhan036/consultant-network/main/BPS_4943.JPG"
               alt=""
+              fetchPriority="high"
             />
 
           </div>
@@ -1455,115 +1456,6 @@ videos: [
 
           </div>
 
-          {/* FLOATING BENEFITS */}
-
-          <div className="hero-floating-benefits">
-
-            <div className="floating-card float-one">
-
-              <GraduationCap />
-
-              <span>
-                {heroSlides[0]?.label || "University Access"}
-              </span>
-
-            </div>
-
-            <div className="floating-card float-two">
-
-              <Headphones />
-
-              <span>
-                {heroSlides[1]?.label || "Dedicated Assistance"}
-              </span>
-
-            </div>
-
-            <div className="floating-card float-three">
-
-              <TrendingUp />
-
-              <span>
-                {heroSlides[2]?.label || "Business Growth"}
-              </span>
-
-            </div>
-
-          </div>
-
-          {/* HERO CONTROLS */}
-
-          <div className="hero-carousel-controls">
-
-            <button
-              type="button"
-              aria-label="Previous hero image"
-              onClick={() =>
-                setHeroIndex(
-                  (i) =>
-                    rotate(
-                      i,
-                      heroSlides.length,
-                      -1
-                    )
-                )
-              }
-            >
-
-              <ChevronLeft size={17} />
-
-            </button>
-
-            <div className="hero-carousel-dots">
-
-              {heroSlides.map(
-                (slide, i) => (
-
-                  <button
-                    type="button"
-                    key={slide.id}
-                    aria-label={`Show hero image ${i + 1}`}
-                    className={
-                      i === heroIndex % (heroSlides.length || 1)
-                        ? "active"
-                        : ""
-                    }
-                    onClick={() =>
-                      setHeroIndex(i)
-                    }
-                  />
-
-                )
-              )}
-
-            </div>
-
-            <button
-              type="button"
-              aria-label="Next hero image"
-              onClick={() =>
-                setHeroIndex(
-                  (i) =>
-                    rotate(
-                      i,
-                      heroSlides.length,
-                      1
-                    )
-                )
-              }
-            >
-
-              <ChevronRight size={17} />
-
-            </button>
-
-          </div>
-
-          <div className="hero-slide-label">
-
-            {currentSlide?.label}
-
-          </div>
 
         </section>
       )}
@@ -1716,28 +1608,9 @@ videos: [
             <div className="cn-about-image">
 
               <img
-                src={resolveImage(
-                  settings.about_image,
-                  consultantAbout
-                )}
-                alt={
-                  settings.about_title ||
-                  "G Educonnect Consultant Network"
-                }
+                src="https://raw.githubusercontent.com/MdFarhan036/consultant-network/main/dae93dbe-9fc1-4ea7-bbce-1f56f74db193.png"
+                alt="G Educonnect consultant network"
                 loading="lazy"
-                onError={(e) => {
-
-                  if (
-                    e.currentTarget.getAttribute("src")
-                    !== consultantAbout
-                  ) {
-
-                    e.currentTarget.src =
-                      consultantAbout;
-
-                  }
-
-                }}
               />
 
             </div>
