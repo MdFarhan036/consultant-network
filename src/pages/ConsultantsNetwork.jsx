@@ -9,7 +9,7 @@ import {
 
 import L from "leaflet";
 
-import consultantAbout from "../assets/consultant-about.jpg";
+const consultantAbout = "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=80";
 
 import "leaflet/dist/leaflet.css";
 import "./ConsultantsNetwork.css";
