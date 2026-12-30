@@ -757,12 +757,64 @@ export default function ConsultantsNetwork() {
         { id: 2, is_active: 1, sort_order: 2, name: "Neha Verma", designation: "Counselling Partner", city: "Delhi", testimonial: "A coordinated process helps students make more informed education decisions.", rating: 5, image_url: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=75" },
         { id: 3, is_active: 1, sort_order: 3, name: "Rahul Mehta", designation: "Admission Advisor", city: "Ahmedabad", testimonial: "A helpful network for consultants looking to grow their education services.", rating: 5, image_url: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=75" }
       ],
-      videos: [
-        { id: 1, is_active: 1, sort_order: 1, consultant_name: "College Nirnay Mentor", designation: "Education Guidance", poster_label: "COURSE GUIDANCE", title: "After Class 12th: What’s Next?", tagline: "Explore courses and plan your next step.", duration: "Demo", video_type: "youtube", video_url: "https://www.youtube.com/watch?v=M7lc1UVf-VE", thumbnail_url: "https://i.ytimg.com/vi/M7lc1UVf-VE/hqdefault.jpg" },
-        { id: 2, is_active: 1, sort_order: 2, consultant_name: "Admissions Team", designation: "Admission Support", poster_label: "ADMISSION TIPS", title: "How to Choose the Right College", tagline: "Shortlist colleges with confidence.", duration: "Demo", video_type: "youtube", video_url: "https://www.youtube.com/watch?v=ysz5S6PUM-U", thumbnail_url: "https://i.ytimg.com/vi/ysz5S6PUM-U/hqdefault.jpg" },
-        { id: 3, is_active: 1, sort_order: 3, consultant_name: "College Nirnay", designation: "Career Guidance", poster_label: "CAREER PLANNING", title: "Find a Course That Fits Your Goals", tagline: "Make an informed education decision.", duration: "Demo", video_type: "youtube", video_url: "https://www.youtube.com/watch?v=ScMzIvxBSi4", thumbnail_url: "https://i.ytimg.com/vi/ScMzIvxBSi4/hqdefault.jpg" },
-        { id: 4, is_active: 1, sort_order: 4, consultant_name: "Partner Network", designation: "Consultant Stories", poster_label: "PARTNER NETWORK", title: "Grow with the Right Support", tagline: "Connect with an education partner network.", duration: "Demo", video_type: "youtube", video_url: "https://www.youtube.com/watch?v=aqz-KE-bpKQ", thumbnail_url: "https://i.ytimg.com/vi/aqz-KE-bpKQ/hqdefault.jpg" }
-      ],
+videos: [
+  {
+    id: 1,
+    is_active: 1,
+    sort_order: 1,
+    consultant_name: "College Nirnay Mentor",
+    designation: "Education Guidance",
+    poster_label: "COURSE GUIDANCE",
+    title: "After Class 12th: What’s Next?",
+    tagline: "Explore courses and plan your next step.",
+    duration: "Demo",
+    video_type: "drive",
+    video_url: "https://drive.google.com/file/d/166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9/preview",
+    thumbnail_url: "https://drive.google.com/thumbnail?id=166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9&sz=w1000"
+  },
+  {
+    id: 2,
+    is_active: 1,
+    sort_order: 2,
+    consultant_name: "Admissions Team",
+    designation: "Admission Support",
+    poster_label: "ADMISSION TIPS",
+    title: "How to Choose the Right College",
+    tagline: "Shortlist colleges with confidence.",
+    duration: "Demo",
+    video_type: "drive",
+    video_url: "https://drive.google.com/file/d/166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9/preview",
+    thumbnail_url: "https://drive.google.com/thumbnail?id=166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9&sz=w1000"
+  },
+  {
+    id: 3,
+    is_active: 1,
+    sort_order: 3,
+    consultant_name: "College Nirnay",
+    designation: "Career Guidance",
+    poster_label: "CAREER PLANNING",
+    title: "Find a Course That Fits Your Goals",
+    tagline: "Make an informed education decision.",
+    duration: "Demo",
+    video_type: "drive",
+    video_url: "https://drive.google.com/file/d/166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9/preview",
+    thumbnail_url: "https://drive.google.com/thumbnail?id=166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9&sz=w1000"
+  },
+  {
+    id: 4,
+    is_active: 1,
+    sort_order: 4,
+    consultant_name: "Partner Network",
+    designation: "Consultant Stories",
+    poster_label: "PARTNER NETWORK",
+    title: "Grow with the Right Support",
+    tagline: "Connect with an education partner network.",
+    duration: "Demo",
+    video_type: "drive",
+    video_url: "https://drive.google.com/file/d/166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9/preview",
+    thumbnail_url: "https://drive.google.com/thumbnail?id=166F8SWIhdWMcB0mcWs-yzaLk7GALiWI9&sz=w1000"
+  }
+],
       events: [
         { id: 1, is_active: 1, sort_order: 1, title: "Education Partner Meet", event_date: "2027-01-20", location: "Jaipur, Rajasthan", description: "Networking and university updates for education partners.", cover_image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=75", gallery: [] },
         { id: 2, is_active: 1, sort_order: 2, title: "University Admission Webinar", event_date: "2027-02-05", location: "Virtual Seminar", description: "Admission guidance and program information webinar.", cover_image: "https://images.unsplash.com/photo-1591115765373-5207764f72e7?auto=format&fit=crop&w=900&q=75", gallery: [] },
