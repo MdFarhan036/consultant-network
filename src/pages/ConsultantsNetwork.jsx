@@ -1608,28 +1608,9 @@ videos: [
             <div className="cn-about-image">
 
               <img
-                src={resolveImage(
-                  settings.about_image,
-                  consultantAbout
-                )}
-                alt={
-                  settings.about_title ||
-                  "G Educonnect Consultant Network"
-                }
+                src="https://raw.githubusercontent.com/MdFarhan036/consultant-network/main/dae93dbe-9fc1-4ea7-bbce-1f56f74db193.png"
+                alt="G Educonnect consultant network"
                 loading="lazy"
-                onError={(e) => {
-
-                  if (
-                    e.currentTarget.getAttribute("src")
-                    !== consultantAbout
-                  ) {
-
-                    e.currentTarget.src =
-                      consultantAbout;
-
-                  }
-
-                }}
               />
 
             </div>
