@@ -1771,7 +1771,7 @@ videos: [
         </section>
       )}
 
-      {/* ================================================
+     {/* ================================================
           DYNAMIC NETWORK MAP
       ================================================ */}
 
@@ -1930,7 +1930,8 @@ videos: [
                         filteredGeoFeatures?.features?.length
                           ? filteredGeoFeatures
                           : indiaData
-                      }                      style={() => ({
+                      }
+                      style={() => ({
                         fillColor: "#ef6c00",
 
                         fillOpacity:
@@ -2126,11 +2127,6 @@ videos: [
         </section>
       )}
 
-      {/* ================================================
-          TESTIMONIALS
-          CMS-managed content
-      ================================================ */}
-
       {visible(settings?.show_testimonials) && testimonials.length > 0 && (
         <section className="section testimonial-section">
 
@@ -2177,10 +2173,9 @@ videos: [
                 >
 
                   <img
-                    src={item.image || [DUMMY_IMAGES.consultant1, DUMMY_IMAGES.consultant2, DUMMY_IMAGES.consultant3][i % 3]}
+                    src={item.image || undefined}
                     alt={item.name}
                     loading="lazy"
-                    onError={(e) => { e.currentTarget.src = [DUMMY_IMAGES.consultant1, DUMMY_IMAGES.consultant2, DUMMY_IMAGES.consultant3][i % 3]; }}
                   />
 
                   <div className="quote-mark">
@@ -2246,7 +2241,6 @@ videos: [
 
         </section>
       )}
-
       {/* ================================================
           TESTIMONIAL VIDEOS
       ================================================ */}
@@ -2255,10 +2249,7 @@ videos: [
         subtitle="Watch our mentors explain how to choose a course, shortlist colleges and plan your next step."
         autoPlayCarousel={true} />
 
-      {/* ================================================
-          EVENTS
-      ================================================ */}
-
+    
       {visible(settings?.show_events) && events.length > 0 && (
         <section
           className="section events-section"
@@ -2323,10 +2314,9 @@ videos: [
                 >
 
                   <img
-                    src={item.image || [DUMMY_IMAGES.event1, DUMMY_IMAGES.event2, DUMMY_IMAGES.event3][i % 3]}
+                    src={item.image || undefined}
                     alt={item.title}
                     loading="lazy"
-                    onError={(e) => { e.currentTarget.src = [DUMMY_IMAGES.event1, DUMMY_IMAGES.event2, DUMMY_IMAGES.event3][i % 3]; }}
                   />
 
                   <div className="event-info">
