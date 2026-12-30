@@ -1996,3 +1996,104 @@
         max-height: 68vh;
     }
 }
+
+
+/* Partnership enquiry + final CTA button polish */
+.cn-db .enquiry-card form .submit-btn {
+  grid-column: 1 / -1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 4px;
+  padding: 13px 20px;
+  border: 1px solid var(--cn-crimson);
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--cn-crimson), var(--cn-crimson-dark));
+  color: #fff;
+  font: 700 14px/1.2 "DM Sans", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 7px 18px rgba(95, 19, 32, .16);
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.cn-db .enquiry-card form .submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--cn-crimson-dark), var(--cn-crimson-deep));
+  box-shadow: 0 10px 22px rgba(95, 19, 32, .22);
+  transform: translateY(-1px);
+}
+
+.cn-db .enquiry-card form .submit-btn:focus-visible,
+.cn-db .final-cta > .btn:focus-visible {
+  outline: 3px solid rgba(201, 146, 42, .55);
+  outline-offset: 3px;
+}
+
+.cn-db .enquiry-card form .submit-btn:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cn-db .enquiry-card textarea {
+  width: 100%;
+  min-height: 112px;
+  padding: 13px 14px;
+  border: 1px solid #dfd2d6;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--cn-text);
+  font: 500 13px/1.55 "DM Sans", sans-serif;
+  resize: vertical;
+  outline: none;
+}
+
+.cn-db .enquiry-card textarea::placeholder {
+  color: #81777a;
+  opacity: 1;
+}
+
+.cn-db .enquiry-card textarea:focus {
+  border-color: var(--cn-crimson);
+  box-shadow: 0 0 0 3px rgba(122, 31, 43, .09);
+}
+
+.cn-db .final-cta > .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  margin-left: auto;
+  padding: 11px 20px;
+  border: 1px solid rgba(255, 255, 255, .72);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--cn-crimson-dark);
+  font: 700 13px/1.2 "DM Sans", sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 5px 16px rgba(35, 8, 15, .12);
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+
+.cn-db .final-cta > .btn:hover {
+  background: #fff5f0;
+  color: var(--cn-crimson-deep);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(35, 8, 15, .18);
+}
+
+@media (max-width: 576px) {
+  .cn-db .enquiry-card form .submit-btn {
+    min-height: 46px;
+    font-size: 13px;
+  }
+
+  .cn-db .final-cta > .btn {
+    width: 100%;
+    margin-left: 0;
+  }
+}
