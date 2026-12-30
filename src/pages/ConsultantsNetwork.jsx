@@ -1608,8 +1608,8 @@ videos: [
             <div className="cn-about-image">
 
               <img
-                src="https://raw.githubusercontent.com/MdFarhan036/consultant-network/main/dae93dbe-9fc1-4ea7-bbce-1f56f74db193.png"
-                alt="G Educonnect consultant network"
+                src="https://api.geduconnect.com/uploads/gallery/1798612131472-499745805.webp"
+                alt="G Educonnect consultant partner event"
                 loading="lazy"
               />
 
