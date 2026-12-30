@@ -2436,3 +2436,83 @@
     min-height: 210px;
   }
 }
+
+/* Partnership enquiry submit button */
+.enquiry-card .btn.btn-primary.submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 20px;
+  border: 1px solid var(--wine, #6a1126);
+  border-radius: 9px;
+  background: var(--wine, #6a1126);
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.enquiry-card .btn.btn-primary.submit-btn:hover:not(:disabled) {
+  background: var(--wine-dark, #4d0b1b);
+  border-color: var(--wine-dark, #4d0b1b);
+  box-shadow: 0 6px 16px rgba(106, 17, 38, .2);
+  transform: translateY(-1px);
+}
+
+.enquiry-card .btn.btn-primary.submit-btn:focus-visible {
+  outline: 3px solid rgba(106, 17, 38, .22);
+  outline-offset: 3px;
+}
+
+.enquiry-card .btn.btn-primary.submit-btn:disabled {
+  cursor: not-allowed;
+  opacity: .65;
+}
+
+/* Final CTA button */
+.final-cta .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  min-height: 42px;
+  padding: 10px 18px;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--wine, #6a1126);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.final-cta .btn:hover {
+  background: transparent;
+  border-color: rgba(255, 255, 255, .85);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.final-cta .btn:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, .45);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .final-cta .btn {
+    margin-left: 0;
+    align-self: flex-start;
+  }
+}
