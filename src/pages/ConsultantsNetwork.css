@@ -2820,3 +2820,229 @@
     font-size: 12px;
   }
 }
+
+/* Network Map — responsive layout overrides */
+.presence-section {
+  width: min(100% - 32px, 1500px);
+  margin: 0 auto;
+  padding: clamp(28px, 4vw, 54px) clamp(16px, 3vw, 42px);
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.presence-section *,
+.presence-section *::before,
+.presence-section *::after {
+  box-sizing: border-box;
+}
+
+.presence-section .cn-map-inner {
+  width: 100%;
+  min-width: 0;
+}
+
+.presence-section .cn-map-header {
+  min-width: 0;
+}
+
+.presence-section .cn-section-title {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: clamp(25px, 3vw, 40px);
+  line-height: 1.15;
+}
+
+.presence-section .cn-state-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.presence-section .cn-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, .8fr);
+  gap: 18px;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.presence-section .map-panel {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.presence-section .map-panel .leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 420px;
+}
+
+.presence-section .cn-sidebar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  min-width: 0;
+}
+
+.presence-section .cn-sidebar-card,
+.presence-section .cn-city-list-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.presence-section .cn-city-list-card {
+  grid-column: 1 / -1;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+@media (max-width: 900px) {
+  .presence-section {
+    width: calc(100% - 24px);
+    padding: 28px 18px;
+  }
+
+  .presence-section .cn-map-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .presence-section .map-panel,
+  .presence-section .map-panel .leaflet-container {
+    min-height: 380px;
+  }
+
+  .presence-section .cn-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .presence-section {
+    width: calc(100% - 20px);
+    margin: 0 auto;
+    padding: 25px 14px;
+    border-radius: 16px;
+  }
+
+  .presence-section .cn-map-header {
+    margin-bottom: 16px;
+  }
+
+  .presence-section .cn-section-label {
+    font-size: 10px;
+    letter-spacing: .14em;
+  }
+
+  .presence-section .cn-section-title {
+    font-size: clamp(24px, 7vw, 30px);
+    line-height: 1.18;
+    margin-bottom: 15px;
+  }
+
+  .presence-section .cn-state-chips {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 7px;
+    padding: 2px 1px 9px;
+    margin-right: -2px;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .presence-section .cn-chip {
+    flex: 0 0 auto;
+    min-height: 34px;
+    padding: 8px 11px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .presence-section .cn-map-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .presence-section .map-panel {
+    width: 100%;
+    min-height: 300px;
+    height: 300px;
+    border-radius: 14px;
+  }
+
+  .presence-section .map-panel .leaflet-container {
+    width: 100% !important;
+    height: 300px !important;
+    min-height: 300px;
+    border-radius: 14px;
+  }
+
+  .presence-section .cn-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .presence-section .cn-sidebar-card {
+    padding: 14px;
+    border-radius: 13px;
+  }
+
+  .presence-section .cn-sidebar-card-label {
+    font-size: 10px;
+    line-height: 1.35;
+  }
+
+  .presence-section .cn-sidebar-card-num {
+    font-size: clamp(23px, 7vw, 30px);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+  }
+
+  .presence-section .cn-sidebar-card-sub {
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .presence-section .cn-city-list-card {
+    grid-column: 1 / -1;
+    max-height: 240px;
+    padding: 14px;
+  }
+
+  .presence-section .cn-city-entry {
+    min-height: 42px;
+    gap: 8px;
+  }
+
+  .presence-section .map-watermark {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 380px) {
+  .presence-section {
+    width: calc(100% - 16px);
+    padding: 22px 11px;
+  }
+
+  .presence-section .cn-sidebar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .presence-section .cn-city-list-card {
+    grid-column: auto;
+  }
+
+  .presence-section .map-panel,
+  .presence-section .map-panel .leaflet-container {
+    height: 270px !important;
+    min-height: 270px;
+  }
+}
