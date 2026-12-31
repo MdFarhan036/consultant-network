@@ -2685,3 +2685,138 @@
     flex-basis: 36px;
   }
 }
+
+/* Consultant Testimonials — tablet and mobile responsive */
+.testimonial-section {
+  min-width: 0;
+}
+
+.testimonial-section .section-row-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+}
+
+.testimonial-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+.testimonial-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.testimonial-card blockquote {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.testimonial-card img {
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .testimonial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .testimonial-card {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonial-section {
+    padding-top: 30px;
+    padding-bottom: 22px;
+  }
+
+  .testimonial-section .section-row-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .testimonial-section .section-row-heading > * {
+    max-width: 100%;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .testimonial-card {
+    grid-template-columns: 58px minmax(0, 1fr);
+    column-gap: 11px;
+    padding: 15px;
+    border-radius: 14px;
+  }
+
+  .testimonial-card img {
+    width: 56px;
+    height: 56px;
+    grid-row: 1 / span 5;
+  }
+
+  .testimonial-card .quote-mark {
+    font-size: 30px;
+    line-height: 20px;
+  }
+
+  .testimonial-card blockquote {
+    font-size: 13px;
+    line-height: 1.55;
+    margin-bottom: 8px;
+  }
+
+  .testimonial-card strong {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .testimonial-card small {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .testimonial-card .stars {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-top: 3px;
+  }
+
+  .testimonial-section .dots {
+    margin-top: 13px;
+  }
+
+  .testimonial-section .dots button {
+    min-width: 9px;
+    min-height: 9px;
+  }
+
+  .testimonial-section .dots button.active {
+    min-width: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .testimonial-card {
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 9px;
+    padding: 13px;
+  }
+
+  .testimonial-card img {
+    width: 46px;
+    height: 46px;
+  }
+
+  .testimonial-card blockquote {
+    font-size: 12px;
+  }
+}
