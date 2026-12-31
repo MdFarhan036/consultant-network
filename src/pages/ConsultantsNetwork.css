@@ -2516,3 +2516,172 @@
     align-self: flex-start;
   }
 }
+
+/* Partnership Enquiry + FAQ responsive layout */
+.enquiry-faq-section {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.enquiry-card,
+.faq-card {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.enquiry-card *,
+.faq-card * {
+  box-sizing: border-box;
+}
+
+.enquiry-card form {
+  min-width: 0;
+}
+
+.enquiry-card input,
+.enquiry-card select,
+.enquiry-card textarea {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.enquiry-card textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.faq-item,
+.faq-item > button,
+.faq-item p {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  .enquiry-faq-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 28px 5% 32px;
+  }
+
+  .enquiry-card,
+  .faq-card {
+    width: 100%;
+    padding: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .enquiry-faq-section {
+    gap: 14px;
+    padding: 24px 16px 28px;
+  }
+
+  .enquiry-card,
+  .faq-card {
+    padding: 17px 15px;
+    border-radius: 15px;
+  }
+
+  .form-heading {
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .form-heading .icon-bubble {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+  }
+
+  .form-heading h2 {
+    font-size: clamp(18px, 5vw, 21px);
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .form-heading p {
+    font-size: 12px;
+    line-height: 1.45;
+    margin: 3px 0 0;
+  }
+
+  .enquiry-card form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .enquiry-card label,
+  .enquiry-card .remarks-field,
+  .enquiry-card .submit-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .enquiry-card input,
+  .enquiry-card select,
+  .enquiry-card textarea {
+    width: 100%;
+    min-height: 43px;
+    padding: 11px 12px;
+    font-size: 14px;
+  }
+
+  .enquiry-card textarea {
+    min-height: 105px;
+  }
+
+  .enquiry-card .btn.btn-primary.submit-btn {
+    min-height: 46px;
+    margin-top: 3px;
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+
+  .faq-list {
+    gap: 9px;
+  }
+
+  .faq-item {
+    border-radius: 9px;
+  }
+
+  .faq-item > button {
+    min-height: 46px;
+    padding: 12px;
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  .faq-item > button svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .faq-item p {
+    padding: 0 12px 13px;
+    font-size: 12px;
+    line-height: 1.55;
+  }
+}
+
+@media (max-width: 380px) {
+  .enquiry-faq-section {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .enquiry-card,
+  .faq-card {
+    padding: 15px 12px;
+  }
+
+  .form-heading .icon-bubble {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+  }
+}
