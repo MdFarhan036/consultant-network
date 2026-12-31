@@ -3210,3 +3210,22 @@
     padding: 12px 10px;
   }
 }
+
+/* Lift statistics cards to overlap the hero image */
+.stats-strip {
+  position: relative;
+  z-index: 5;
+  margin-top: -76px;
+}
+
+@media (max-width: 1024px) {
+  .stats-strip {
+    margin-top: -58px;
+  }
+}
+
+@media (max-width: 576px) {
+  .stats-strip {
+    margin-top: -38px;
+  }
+}
