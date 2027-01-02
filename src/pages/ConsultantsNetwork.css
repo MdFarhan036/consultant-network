@@ -3294,13 +3294,13 @@
 
 /* Hero copy — wider heading while keeping the paragraph compact */
 .hero-background-carousel .hero-copy {
-  width: min(72%, 900px);
-  max-width: 900px;
+  width: min(72%, 850px);
+  max-width: 850px;
 }
 
 .hero-background-carousel .hero-copy h1 {
   width: 100%;
-  max-width: 900px;
+  max-width: 850px;
 }
 
 .hero-background-carousel .hero-copy > p {
@@ -3315,12 +3315,12 @@
 
 @media (max-width: 1050px) {
   .hero-background-carousel .hero-copy {
-    width: min(72%, 760px);
-    max-width: 760px;
+    width: min(72%, 720px);
+    max-width: 720px;
   }
 
   .hero-background-carousel .hero-copy h1 {
-    max-width: 760px;
+    max-width: 720px;
   }
 
   .hero-background-carousel .hero-copy > p {
