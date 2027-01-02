@@ -3292,10 +3292,15 @@
   }
 }
 
-/* Hero copy — narrower paragraph width and stronger text contrast */
+/* Hero copy — wider heading while keeping the paragraph compact */
 .hero-background-carousel .hero-copy {
-  width: min(52%, 650px);
-  max-width: 650px;
+  width: min(72%, 900px);
+  max-width: 900px;
+}
+
+.hero-background-carousel .hero-copy h1 {
+  width: 100%;
+  max-width: 900px;
 }
 
 .hero-background-carousel .hero-copy > p {
@@ -3310,7 +3315,12 @@
 
 @media (max-width: 1050px) {
   .hero-background-carousel .hero-copy {
-    width: min(60%, 620px);
+    width: min(72%, 760px);
+    max-width: 760px;
+  }
+
+  .hero-background-carousel .hero-copy h1 {
+    max-width: 760px;
   }
 
   .hero-background-carousel .hero-copy > p {
