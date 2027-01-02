@@ -3291,3 +3291,44 @@
       );
   }
 }
+
+/* Hero copy — narrower paragraph width and stronger text contrast */
+.hero-background-carousel .hero-copy {
+  width: min(52%, 650px);
+  max-width: 650px;
+}
+
+.hero-background-carousel .hero-copy > p {
+  width: min(100%, 500px);
+  max-width: 500px;
+  color: #30292b;
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 500;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, .35);
+}
+
+@media (max-width: 1050px) {
+  .hero-background-carousel .hero-copy {
+    width: min(60%, 620px);
+  }
+
+  .hero-background-carousel .hero-copy > p {
+    max-width: 460px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-background-carousel .hero-copy {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-background-carousel .hero-copy > p {
+    width: min(100%, 440px);
+    max-width: 440px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #30292b;
+  }
+}
