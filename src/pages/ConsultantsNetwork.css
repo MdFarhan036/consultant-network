@@ -3229,3 +3229,34 @@
     margin-top: -38px;
   }
 }
+
+/* Hero background — reduce the washed-out overlay and reveal the photo */
+.hero-background-carousel .hero-bg-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, .94) 0%,
+      rgba(255, 255, 255, .88) 27%,
+      rgba(255, 255, 255, .68) 44%,
+      rgba(255, 255, 255, .22) 66%,
+      rgba(43, 43, 43, .10) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(106, 17, 38, .12),
+      transparent 30%
+    );
+}
+
+@media (max-width: 760px) {
+  .hero-background-carousel .hero-bg-overlay {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(255, 255, 255, .94) 0%,
+        rgba(255, 255, 255, .84) 40%,
+        rgba(255, 255, 255, .28) 76%,
+        rgba(43, 43, 43, .16) 100%
+      );
+  }
+}
