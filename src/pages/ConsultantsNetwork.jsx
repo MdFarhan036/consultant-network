@@ -852,7 +852,7 @@ videos: [
       benefits: cards(data.benefits),
       steps: cards(data.process_steps),
       testimonials: published(data.testimonials).map((row, index) => ({ ...row, role: row.designation, quote: row.testimonial, image: resolveImage(row.image_url, [DUMMY_IMAGES.consultant1, DUMMY_IMAGES.consultant2, DUMMY_IMAGES.consultant3][index % 3]) })),
-      videoStories: published(data.videos).map(row => ({ ...row, name: row.consultant_name, role: row.designation, label: row.poster_label, image: resolveImage(row.thumbnail_url, consultantAbout) })),
+      videoStories: published(data.videos).map((row, index) => ({ ...row, name: row.consultant_name, role: row.designation, label: row.poster_label, thumbnail_url: ["/partner-feedback-01.webp.jpeg", "/partner-feedback-02.webp.jpeg", "/partner-feedback-03.webp.jpeg"][index] || resolveImage(row.thumbnail_url, consultantAbout), image: resolveImage(row.thumbnail_url, consultantAbout) })),
       events: published(data.events).map((row, index) => ({ ...row, date: String(row.event_date || "").slice(0, 10), place: row.location, desc: row.description, image: resolveImage(row.cover_image, [DUMMY_IMAGES.event1, DUMMY_IMAGES.event2, DUMMY_IMAGES.event3][index % 3]), gallery: row.gallery || [] })),
       faqs: published(data.faqs).map(row => [row.question, row.answer, row.id])
     });
